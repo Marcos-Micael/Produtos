@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "q/qTmTSHWqe0yi7y7gkdxtXDPasNuQSMws1/U32zJ5pDqV/nQwJYc8K0XuPYTR9DGycGBvrAHKG/RP3L1jyhUg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\202312030002\\Downloads\\SolucaoProdutos\\ProjetoProdutos\\ProjetoProdutos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\202312030002\\.nuget\\packages\\mysqlconnector\\2.2.5\\mysqlconnector.2.2.5.nupkg.sha512"
+  ],
+  "logs": []
+}
